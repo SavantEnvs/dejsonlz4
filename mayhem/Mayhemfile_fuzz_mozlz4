@@ -1,0 +1,9 @@
+project: savantenvs/dejsonlz4
+target: fuzz-mozlz4
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-mozlz4/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mozlz4
+    libfuzzer: true
+    timeout: 5
